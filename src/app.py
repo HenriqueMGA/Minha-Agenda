@@ -29,7 +29,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://minha-agenda-frontend-eight.vercel.app",
-        "https://minha-agenda-front-beta.vercel.app/",
+        "https://minha-agenda-front-beta.vercel.app",
         # Páginas abertas direto do arquivo (file://) enviam Origin "null"
         "null",
     ],
